@@ -1,4 +1,4 @@
-# AjayOS v3
+# Ardos v3
 
 > A distributed operating system prototype for AVR microcontrollers.
 
@@ -11,9 +11,9 @@
 
 ## Overview
 
-AjayOS is a distributed operating system prototype built from scratch for AVR microcontrollers.
+Ardos is a distributed operating system prototype built from scratch for AVR microcontrollers.
 
-Unlike traditional Arduino projects, AjayOS explores real operating system concepts including:
+Unlike traditional Arduino projects, Ardos explores real operating system concepts including:
 
 - Kernel Design
 - Command Line Interface (CLI)
@@ -60,7 +60,7 @@ The primary objective of this project is educational—to understand how modern 
                       │
                  Shell (CLI)
                       │
-                 AjayOS Kernel
+                 Ardos Kernel
        ┌──────────┬──────────┬──────────┐
        │ CPU Mgr  │ IPC Mgr  │ VM Mgr   │
        └──────────┴──────────┴──────────┘
