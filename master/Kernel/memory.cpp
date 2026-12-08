@@ -95,7 +95,7 @@ void vmWrite(uint8_t page,
 void vmPrint()
 {
     Serial.println();
-    Serial.println(F("========== AjayOS Virtual Memory =========="));
+    Serial.println(F("========== ArdOS Virtual Memory =========="));
     Serial.println();
 
     Serial.print(F("Frames        : "));

@@ -18,7 +18,7 @@ void kernelInit()
     while (!Serial);
 
     Serial.println();
-    Serial.println(F("AJAY OS v3"));
+    Serial.println(F("ArdOS v1.0.0"));
     Serial.println();
 
     Serial.println(F("Booting Kernel..."));
@@ -72,7 +72,7 @@ vmPrint();
     Serial.println(vmRead(4,0));
 
     Serial.println();
-    Serial.println(F("AjayOS > "));
+    Serial.println(F("ArdOS > "));
 }
 
 void kernelLoop()

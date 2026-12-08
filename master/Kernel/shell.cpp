@@ -37,7 +37,7 @@ void shellUpdate()
             commandLength = 0;
 
             // Display the prompt
-            Serial.print(F("AjayOS > "));
+            Serial.print(F("ArdOS > "));
 
             continue;
         }

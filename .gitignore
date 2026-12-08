@@ -1,0 +1,20 @@
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+*.o
+*.d
+*.a
+
+# Local tools (e.g. PuTTY download)
+putty.exe
+PuTTY*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp

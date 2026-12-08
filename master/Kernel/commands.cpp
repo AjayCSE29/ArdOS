@@ -12,7 +12,7 @@ void bootScreen()
 {
     Serial.println();
     Serial.println(F("========================================"));
-    Serial.println(F("            AJAY OS v3.0.0"));
+    Serial.println(F("            ArdOS v1.0.0"));
     Serial.println(F("========================================"));
     Serial.println(F(" "));
 
@@ -27,7 +27,7 @@ void bootScreen()
     Serial.println(F("Type 'help' to begin."));
     Serial.println(F(" "));
 
-    Serial.print(F("AjayOS > "));
+    Serial.print(F("ArdOS > "));
 }
 
 void cmd_vm()
